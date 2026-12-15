@@ -1,0 +1,53 @@
+
+name: Build Ultimate Football 26 APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download project
+        uses: actions/checkout@v4
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Install game dependencies
+        working-directory: Ultimate_Football_26_Complete_GitHub_Project
+        run: npm install
+
+      - name: Create Android project
+        working-directory: Ultimate_Football_26_Complete_GitHub_Project
+        run: npx cap add android
+
+      - name: Prepare Android game
+        working-directory: Ultimate_Football_26_Complete_GitHub_Project
+        run: npx cap sync android
+
+      - name: Build APK
+        working-directory: Ultimate_Football_26_Complete_GitHub_Project/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Download APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ultimate-Football-26-APK
+          path: Ultimate_Football_26_Complete_GitHub_Project/android/app/build/outputs/apk/debug/app-debug.apk

@@ -1,0 +1,29 @@
+ULTIMATE FOOTBALL 26 — COMPLETE GITHUB APK PROJECT
+
+This ZIP is a complete new-repository upload package. It includes:
+- The 2D Lite game and web assets in www/
+- Capacitor package.json and capacitor.config.json at repository root
+- A GitHub Actions workflow at .github/workflows/build-apk.yml
+
+CREATE A NEW GITHUB PROJECT
+1. Download and extract this ZIP on your computer.
+2. On GitHub, create a NEW repository. Choose Public and add a README if desired.
+3. In the new repository choose Add file > Upload files.
+4. Upload ALL CONTENTS of the extracted UF26_Full_GitHub_Project folder.
+   Important: include the hidden .github folder and its workflows/build-apk.yml file.
+   Do not upload the outer folder as one nested folder, and do not upload this ZIP itself.
+5. Click Commit changes.
+6. Open Actions. Select "Build Ultimate Football 26 APK".
+7. If prompted, enable GitHub Actions. Click Run workflow.
+8. When the run completes with a green tick, open the run and download the
+   artifact named Ultimate-Football-26-APK.
+9. Extract the artifact ZIP to find app-debug.apk.
+
+IMPORTANT LIMITATIONS
+- This workflow builds a debug APK using GitHub-hosted build tools.
+- It has not been executed against your GitHub account; if it fails, share the
+  first red failed step's full log so the workflow can be corrected.
+- An APK build does not guarantee the Telstra Lite 2 supports the app. The phone's
+  Android version, CPU architecture, available memory, and installation policy
+  must be compatible. The 2D Lite game is lighter than the original 3D version,
+  but device compatibility must be tested.

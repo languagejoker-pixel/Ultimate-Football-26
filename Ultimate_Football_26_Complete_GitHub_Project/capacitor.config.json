@@ -1,0 +1,8 @@
+{
+  "appId": "com.ultimatefootball26.lite",
+  "appName": "Ultimate Football 26",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Ultimate Football 26",
+ "description": "3D football game",
+ "launch_path": "/index.html",
+ "icons": {
+  "56": "/icon-56.png",
+  "112": "/icon-112.png",
+  "128": "/icon-128.png"
+ },
+ "developer": {
+  "name": "UF26"
+ },
+ "type": "web",
+ "version": "1.0.0",
+ "default_locale": "en",
+ "orientation": "landscape-primary"
+}
